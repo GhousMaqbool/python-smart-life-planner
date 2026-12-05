@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+
+# generated PDFs and private financial records must never be committed
+reports/*
+!reports/.gitkeep
+*.corrupt
+*.tmp
+
+# data/trips.json, budgets.json and reports.json are committed EMPTY as placeholders.
+# After you start using the app run:
+#   git update-index --skip-worktree data/trips.json data/budgets.json data/reports.json
+# so your personal records are never committed.

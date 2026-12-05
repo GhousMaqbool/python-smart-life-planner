@@ -1,0 +1,310 @@
+{
+  "disclaimer": "All costs are rough ESTIMATES in PKR for planning only (not guaranteed market prices). Transport is a round-trip per-person cost quoted for a Lahore departure; other departure cities use the percentage factors in settings.",
+  "settings": {
+    "emergency_percent": 10,
+    "category_percent": {
+      "food": {
+        "Budget": 80,
+        "Standard": 100,
+        "Premium": 150
+      },
+      "activities": {
+        "Budget": 80,
+        "Standard": 100,
+        "Premium": 160
+      },
+      "miscellaneous": {
+        "Budget": 80,
+        "Standard": 100,
+        "Premium": 160
+      }
+    },
+    "default_transport": {
+      "Budget": "Bus",
+      "Standard": "Private Car",
+      "Premium": "Private Car"
+    },
+    "same_city_percent": 10,
+    "departure_city_percent": {
+      "Lahore": 100,
+      "Islamabad": 70,
+      "Rawalpindi": 70,
+      "Peshawar": 80,
+      "Faisalabad": 110,
+      "Sahiwal": 110,
+      "Multan": 140,
+      "Karachi": 180,
+      "Quetta": 180
+    }
+  },
+  "destinations": [
+    {
+      "name": "Murree",
+      "region": "Punjab",
+      "category": "Mountains",
+      "transport_cost_per_person": {
+        "Bus": 2500,
+        "Private Car": 4500
+      },
+      "accommodation_cost_per_room_night": {
+        "Budget": 4500,
+        "Standard": 9000,
+        "Premium": 22000
+      },
+      "food_cost_per_person_day": 2000,
+      "activities_cost_per_person_day": 1200,
+      "miscellaneous_cost_per_person_day": 500,
+      "room_capacity": 2,
+      "travel_categories": [
+        "Budget",
+        "Standard",
+        "Premium"
+      ],
+      "highlights": [
+        "Mall Road",
+        "Pindi Point",
+        "Patriata (New Murree)",
+        "Kashmir Point",
+        "Governor's House Walk"
+      ]
+    },
+    {
+      "name": "Nathiagali",
+      "region": "Khyber Pakhtunkhwa",
+      "category": "Mountains",
+      "transport_cost_per_person": {
+        "Bus": 3000,
+        "Private Car": 5000
+      },
+      "accommodation_cost_per_room_night": {
+        "Budget": 4000,
+        "Standard": 8500,
+        "Premium": 18000
+      },
+      "food_cost_per_person_day": 1900,
+      "activities_cost_per_person_day": 1000,
+      "miscellaneous_cost_per_person_day": 500,
+      "room_capacity": 2,
+      "travel_categories": [
+        "Budget",
+        "Standard",
+        "Premium"
+      ],
+      "highlights": [
+        "Mukeshpuri Track",
+        "Miranjani Trek",
+        "Dunga Gali Pipeline Track",
+        "Ayubia National Park"
+      ]
+    },
+    {
+      "name": "Swat",
+      "region": "Khyber Pakhtunkhwa",
+      "category": "Mountains",
+      "transport_cost_per_person": {
+        "Bus": 4500,
+        "Private Car": 8000
+      },
+      "accommodation_cost_per_room_night": {
+        "Budget": 4500,
+        "Standard": 9500,
+        "Premium": 24000
+      },
+      "food_cost_per_person_day": 2100,
+      "activities_cost_per_person_day": 1500,
+      "miscellaneous_cost_per_person_day": 600,
+      "room_capacity": 2,
+      "travel_categories": [
+        "Budget",
+        "Standard",
+        "Premium"
+      ],
+      "highlights": [
+        "Malam Jabba",
+        "Fizagat Park",
+        "Mingora Bazaar",
+        "Saidu Sharif Stupa",
+        "Swat River Bank"
+      ]
+    },
+    {
+      "name": "Kalam",
+      "region": "Khyber Pakhtunkhwa",
+      "category": "Lakes & Nature",
+      "transport_cost_per_person": {
+        "Bus": 5000,
+        "Private Car": 9000
+      },
+      "accommodation_cost_per_room_night": {
+        "Budget": 4000,
+        "Standard": 9000,
+        "Premium": 22000
+      },
+      "food_cost_per_person_day": 2000,
+      "activities_cost_per_person_day": 1800,
+      "miscellaneous_cost_per_person_day": 600,
+      "room_capacity": 2,
+      "travel_categories": [
+        "Budget",
+        "Standard",
+        "Premium"
+      ],
+      "highlights": [
+        "Mahodand Lake",
+        "Ushu Forest",
+        "Spinkhor Valley",
+        "Kalam Bazaar"
+      ]
+    },
+    {
+      "name": "Hunza",
+      "region": "Gilgit-Baltistan",
+      "category": "Mountains",
+      "transport_cost_per_person": {
+        "Bus": 9500,
+        "Private Car": 16000
+      },
+      "accommodation_cost_per_room_night": {
+        "Budget": 5000,
+        "Standard": 12000,
+        "Premium": 30000
+      },
+      "food_cost_per_person_day": 2400,
+      "activities_cost_per_person_day": 2000,
+      "miscellaneous_cost_per_person_day": 700,
+      "room_capacity": 2,
+      "travel_categories": [
+        "Budget",
+        "Standard",
+        "Premium"
+      ],
+      "highlights": [
+        "Baltit Fort",
+        "Altit Fort",
+        "Attabad Lake",
+        "Eagle's Nest Viewpoint",
+        "Passu Cones"
+      ]
+    },
+    {
+      "name": "Skardu",
+      "region": "Gilgit-Baltistan",
+      "category": "Mountains",
+      "transport_cost_per_person": {
+        "Bus": 10500,
+        "Private Car": 18000,
+        "Flight": 28000
+      },
+      "accommodation_cost_per_room_night": {
+        "Budget": 5500,
+        "Standard": 13000,
+        "Premium": 35000
+      },
+      "food_cost_per_person_day": 2500,
+      "activities_cost_per_person_day": 2500,
+      "miscellaneous_cost_per_person_day": 800,
+      "room_capacity": 2,
+      "travel_categories": [
+        "Budget",
+        "Standard",
+        "Premium"
+      ],
+      "highlights": [
+        "Shangrila Resort Lake",
+        "Upper Kachura Lake",
+        "Shigar Fort",
+        "Sarfaranga Cold Desert",
+        "Deosai Plains"
+      ]
+    },
+    {
+      "name": "Naran",
+      "region": "Khyber Pakhtunkhwa",
+      "category": "Lakes & Nature",
+      "transport_cost_per_person": {
+        "Bus": 4000,
+        "Private Car": 7500
+      },
+      "accommodation_cost_per_room_night": {
+        "Budget": 4000,
+        "Standard": 9000,
+        "Premium": 23000
+      },
+      "food_cost_per_person_day": 2000,
+      "activities_cost_per_person_day": 1500,
+      "miscellaneous_cost_per_person_day": 600,
+      "room_capacity": 3,
+      "travel_categories": [
+        "Budget",
+        "Standard",
+        "Premium"
+      ],
+      "highlights": [
+        "Saiful Muluk Lake",
+        "Lalazar Plateau",
+        "Babusar Top",
+        "Kunhar River Bank"
+      ]
+    },
+    {
+      "name": "Lahore",
+      "region": "Punjab",
+      "category": "Historical Places",
+      "transport_cost_per_person": {
+        "Bus": 1500,
+        "Private Car": 3000
+      },
+      "accommodation_cost_per_room_night": {
+        "Budget": 4500,
+        "Standard": 9000,
+        "Premium": 25000
+      },
+      "food_cost_per_person_day": 1800,
+      "activities_cost_per_person_day": 1000,
+      "miscellaneous_cost_per_person_day": 400,
+      "room_capacity": 3,
+      "travel_categories": [
+        "Budget",
+        "Standard",
+        "Premium"
+      ],
+      "highlights": [
+        "Badshahi Mosque",
+        "Lahore Fort",
+        "Shalimar Gardens",
+        "Walled City & Food Street",
+        "Wagah Border Ceremony"
+      ]
+    },
+    {
+      "name": "Islamabad",
+      "region": "Islamabad Capital Territory",
+      "category": "Historical Places",
+      "transport_cost_per_person": {
+        "Bus": 3000,
+        "Private Car": 6000
+      },
+      "accommodation_cost_per_room_night": {
+        "Budget": 5000,
+        "Standard": 10500,
+        "Premium": 28000
+      },
+      "food_cost_per_person_day": 2000,
+      "activities_cost_per_person_day": 900,
+      "miscellaneous_cost_per_person_day": 500,
+      "room_capacity": 2,
+      "travel_categories": [
+        "Budget",
+        "Standard",
+        "Premium"
+      ],
+      "highlights": [
+        "Faisal Mosque",
+        "Lok Virsa Museum",
+        "Taxila Museum",
+        "Margalla Hills Trail",
+        "Saidpur Village"
+      ]
+    }
+  ]
+}
